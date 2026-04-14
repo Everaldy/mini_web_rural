@@ -1,30 +1,34 @@
 # Mini Web Rural
 
-Proyecto web estático sencillo hecho con **HTML, CSS y JavaScript**. Sirve como base para crear una página informativa o promocional relacionada con un entorno rural, un negocio local o un proyecto comunitario.
+Este proyecto lo hice como una página web sencilla con **HTML, CSS y JavaScript**. La idea es tener una base para mostrar información de un entorno rural, un negocio local o cualquier proyecto pequeño que quiera verse en la web.
 
-## Estructura del proyecto
+## Autor
+
+Everaldy ayala
+
+## Archivos del proyecto
 
 - `index.html`: contiene la estructura principal de la página.
-- `estilos.css`: define los estilos visuales del sitio.
-- `funciones.js`: agrega la parte de interactividad con JavaScript.
+- `estilos.css`: tiene los estilos y el diseño visual.
+- `funciones.js`: incluye la parte de interacción con JavaScript.
 
 ## Cómo usarlo
 
 1. Abre `index.html` en tu navegador.
-2. Edita los archivos según el contenido que quieras mostrar.
+2. Cambia los textos, imágenes y secciones según lo que necesites.
 3. Guarda los cambios y recarga la página para ver el resultado.
 
 ## Personalización
 
-- Cambia textos, títulos e imágenes desde `index.html`.
-- Modifica colores, tipografías y distribución desde `estilos.css`.
-- Agrega botones, validaciones o efectos desde `funciones.js`.
+- Puedes modificar colores, tipografías y organización desde `estilos.css`.
+- También puedes agregar funciones o efectos en `funciones.js`.
+- Todo está pensado para que sea fácil de editar.
 
 ## Requisitos
 
 - Un navegador moderno.
-- No necesita instalación de dependencias.
+- No necesita instalar dependencias.
 
 ## Nota
 
-Este proyecto está en una versión inicial, así que puedes ampliarlo fácilmente según tus necesidades.
+Este proyecto está en una fase inicial, así que todavía se puede seguir mejorando y adaptando a lo que se quiera mostrar.
