@@ -1,28 +1,40 @@
-/*
-    El selector universal aplica reglas a todos los elementos.
-    Se usa para empezar con una base ordenada.
-*/
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-
-/*
-    body controla el estilo general de la página.
-*/
 body {
     font-family: Arial, sans-serif;
     background-color: #f4f1e8;
+    background-image:
+        radial-gradient(circle at 15% 20%, rgba(255, 244, 190, 0.55) 0, rgba(255, 244, 190, 0) 26%),
+        radial-gradient(circle at 85% 18%, rgba(255, 255, 255, 0.45) 0, rgba(255, 255, 255, 0) 20%),
+        linear-gradient(180deg, #b8d8eb 0%, #d8ecf3 24%, #e9dfb8 24%, #efe7cb 58%, #dce9c1 58%, #c6d99d 76%, #aec47d 100%);
+    background-attachment: fixed;
     color: #2c2c2c;
     line-height: 1.6;
+    position: relative;
 }
 
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(160deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0) 38%),
+        repeating-linear-gradient(
+            -12deg,
+            rgba(92, 126, 55, 0.08) 0,
+            rgba(92, 126, 55, 0.08) 14px,
+            rgba(255, 255, 255, 0) 14px,
+            rgba(255, 255, 255, 0) 42px
+        );
+    opacity: 0.5;
+    z-index: -1;
+}
 
-/*
-    Estilos del encabezado principal.
-*/
 .encabezado {
     background-color: #4f772d;
     color: white;
@@ -30,10 +42,6 @@ body {
     padding: 30px 20px;
 }
 
-
-/*
-    Menú principal.
-*/
 .menu {
     background-color: #31572c;
     display: flex;
@@ -43,28 +51,16 @@ body {
     flex-wrap: wrap;
 }
 
-
-/*
-    Enlaces del menú.
-*/
 .menu a {
     color: white;
     text-decoration: none;
     font-weight: bold;
 }
 
-
-/*
-    Efecto visual cuando el usuario pasa el mouse por encima.
-*/
 .menu a:hover {
     text-decoration: underline;
 }
 
-
-/*
-    Contenedor principal del contenido.
-*/
 .contenedor {
     width: 90%;
     max-width: 1000px;
@@ -73,30 +69,19 @@ body {
     gap: 20px;
 }
 
-
-/*
-    Estilo tipo tarjeta para las secciones.
-*/
 .tarjeta {
-    background-color: white;
+    background-color: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(2px);
     padding: 20px;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
-
-/*
-    Espacio debajo de los subtítulos.
-*/
 .tarjeta h2 {
     margin-bottom: 12px;
     color: #31572c;
 }
 
-
-/*
-    Estilo para cada noticia.
-*/
 .noticia {
     margin-top: 15px;
     padding: 12px;
@@ -105,10 +90,6 @@ body {
     border-radius: 8px;
 }
 
-
-/*
-    Botones de la página.
-*/
 button {
     background-color: #4f772d;
     color: white;
@@ -119,18 +100,10 @@ button {
     cursor: pointer;
 }
 
-
-/*
-    Cambio visual cuando el mouse pasa sobre el botón.
-*/
 button:hover {
     background-color: #31572c;
 }
 
-
-/*
-    Formulario organizado en columna.
-*/
 form {
     display: flex;
     flex-direction: column;
@@ -138,10 +111,6 @@ form {
     margin-top: 10px;
 }
 
-
-/*
-    Estilo para campos de texto y área de mensaje.
-*/
 input,
 textarea {
     padding: 10px;
@@ -150,19 +119,11 @@ textarea {
     font-size: 16px;
 }
 
-
-/*
-    Mensaje de respuesta del formulario.
-*/
 #respuestaFormulario {
     margin-top: 12px;
     font-weight: bold;
 }
 
-
-/*
-    Pie de página.
-*/
 .pie {
     background-color: #31572c;
     color: white;
@@ -171,25 +132,48 @@ textarea {
     margin-top: 30px;
 }
 
-
-/*
-    Media query:
-    Estas reglas se activan cuando la pantalla es pequeña.
-    Sirven para mejorar la visualización en celular y tableta.
-*/
 @media (max-width: 768px) {
     .encabezado h1 {
         font-size: 24px;
     }
-
 
     .menu {
         flex-direction: column;
         align-items: center;
     }
 
-
     .contenedor {
         width: 95%;
     }
+}
+/* Mejora visual del formulario */
+#contacto {
+    background: linear-gradient(135deg, #e9f5db, #d8f3dc);
+}
+
+form {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs más modernos */
+input, textarea {
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #4f772d;
+    outline: none;
+    box-shadow: 0 0 5px rgba(79, 119, 45, 0.4);
+}
+
+/* Botón más llamativo */
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
 }

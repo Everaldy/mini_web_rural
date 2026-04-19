@@ -5,7 +5,6 @@ const correo = document.getElementById("correo");
 const mensaje = document.getElementById("mensaje");
 const respuestaFormulario = document.getElementById("respuestaFormulario");
 
-
 btnBienvenida.addEventListener("click", function () {
     alert("¡Bienvenido! Gracias por visitar nuestro sitio web rural.");
 });
@@ -13,7 +12,7 @@ btnBienvenida.addEventListener("click", function () {
 formulario.addEventListener("submit", function (evento) {
     evento.preventDefault();
 
-     if (
+    if (
         nombre.value.trim() === "" ||
         correo.value.trim() === "" ||
         mensaje.value.trim() === ""
@@ -24,13 +23,12 @@ formulario.addEventListener("submit", function (evento) {
     }
 
     if (!correo.value.includes("@") || !correo.value.includes(".")) {
-         respuestaFormulario.textContent = "Por favor, escribe un correo válido."; respuestaFormulario.textContent = "Por favor, escribe un correo válido.";
-            respuestaFormulario.style.color = "red";
-return;
+        respuestaFormulario.textContent = "Por favor, escribe un correo válido.";
+        respuestaFormulario.style.color = "red";
+        return;
     }
 
     respuestaFormulario.textContent = "Formulario enviado correctamente.";
-     respuestaFormulario.style.color = "green";
+    respuestaFormulario.style.color = "green";
     formulario.reset();
 });
-
